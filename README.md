@@ -82,5 +82,26 @@ siem-alert-triage-lab/
 - Log analysis
 
 
+
+## 📸 Lab Demonstration
+
+### Brute Force Detection
+![Brute Force Detection](docs/images/bruteforce%20query%20and%20detection.png)
+
+### Failed Login Analysis  
+![Brute Force Detection Results](docs/images/Bruteforce%20detection.png)
+
+### Successful Login Patterns
+![Successful Logins](docs/images/Successful%20Login.png)
+
+### Failed vs Successful Comparison
+![Login Comparison](docs/images/Comparing%20between%20failed%20and%20successful%20logins.png)
+
+### Data Ingestion Verification
+![Basic Data Check](docs/images/Basic%20Data%20Check%20(2).png)
+
+### Event Simulator Running
+![Terminal Simulator](docs/images/Terminal%20with%20simulator.png)
+
 ## 📚 Additional Documentation
 - [Project Structure Explained](PROJECT_STRUCTURE.md) - Detailed explanation of each file and directory
